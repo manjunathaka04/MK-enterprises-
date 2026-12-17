@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MK Enterprises, Thyagarthi - Electricals, CCTV, solar, appliance sales and repair services.">
+  <meta name="theme-color" content="#073b78">
+  <title>MK Enterprises | Thyagarthi</title>
+  <style>
+    :root{--navy:#073b78;--blue:#0878d1;--sky:#eaf5ff;--ink:#172638;--muted:#5e6b78;--white:#fff;--line:#dce7f1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Kannada",sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #001b3b30}
+    .nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:1.25rem;font-weight:800;letter-spacing:.3px}.brand span{color:#8fd0ff}
+    nav{display:flex;gap:20px;align-items:center;font-size:.94rem}nav a:hover{color:#9bd7ff}
+    .lang{border:1px solid #ffffff70;background:transparent;color:#fff;padding:8px 11px;border-radius:8px;cursor:pointer}
+    .hero{background:linear-gradient(120deg,#062e61,#0878d1);color:#fff;padding:76px 0 70px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .8fr;gap:35px;align-items:center}
+    .eyebrow{color:#a9ddff;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.82rem}
+    h1{font-size:clamp(2.1rem,5vw,3.8rem);line-height:1.13;margin:12px 0 18px}.hero p{font-size:1.1rem;color:#e1f1ff;max-width:650px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 19px;border-radius:9px;font-weight:700;background:#fff;color:var(--navy)}
+    .btn.alt{background:#ffffff18;color:#fff;border:1px solid #ffffff80}.hero-card{background:#ffffff12;border:1px solid #ffffff35;padding:26px;border-radius:18px;backdrop-filter:blur(4px)}
+    .hero-card strong{font-size:1.4rem;display:block}.hero-card p{font-size:.98rem}
+    section{padding:68px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 35px}.section-head h2{font-size:2rem;color:var(--navy);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:15px;padding:22px;background:#fff;box-shadow:0 8px 24px #173b5b0a}
+    .icon{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:1.45rem;margin-bottom:12px}
+    .card h3{margin:0 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .about{background:#f4f9fd}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-panel{background:#fff;padding:28px;border-radius:16px;border:1px solid var(--line)}
+    .ticks{padding:0;list-style:none}.ticks li{margin:10px 0}.ticks li:before{content:"✓";color:#0878d1;font-weight:900;margin-right:10px}
+    .contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d3e8fa}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-box{background:#ffffff12;border:1px solid #ffffff35;border-radius:15px;padding:24px}
+    .contact-box p{color:#e0efff}.contact-box a{font-weight:700;color:#9ed9ff}.contact-box h3{margin-top:0}
+    footer{background:#04264e;color:#c8d9e9;text-align:center;padding:20px;font-size:.9rem}
+    .float{position:fixed;right:18px;bottom:18px;background:#18a957;color:#fff;padding:13px 18px;border-radius:50px;font-weight:800;box-shadow:0 5px 18px #0003;z-index:20}
+    @media(max-width:760px){.nav{padding:12px 0;flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-between;gap:8px;font-size:.82rem}.hero{padding:54px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}section{padding:52px 0}}
+    @media(max-width:480px){.grid{grid-template-columns:1fr}.hero-card{display:none}.section-head h2{font-size:1.7rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">MK <span>ENTERPRISES</span></a>
+    <nav>
+      <a href="#home" data-kn="ಮುಖಪುಟ" data-en="Home">ಮುಖಪುಟ</a>
+      <a href="#services" data-kn="ಸೇವೆಗಳು" data-en="Services">ಸೇವೆಗಳು</a>
+      <a href="#about" data-kn="ನಮ್ಮ ಬಗ್ಗೆ" data-en="About">ನಮ್ಮ ಬಗ್ಗೆ</a>
+      <a href="#contact" data-kn="ಸಂಪರ್ಕ" data-en="Contact">ಸಂಪರ್ಕ</a>
+    </nav>
+    <button class="lang" id="langBtn" type="button">English</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow" data-kn="ಥ್ಯಾಗರ್ತಿ • ನಿಮ್ಮ ವಿಶ್ವಾಸಾರ್ಹ ಸೇವಾ ಕೇಂದ್ರ" data-en="THYAGARTHI • YOUR TRUSTED SERVICE CENTRE">ಥ್ಯಾಗರ್ತಿ • ನಿಮ್ಮ ವಿಶ್ವಾಸಾರ್ಹ ಸೇವಾ ಕೇಂದ್ರ</div>
+      <h1 data-kn="ವಿದ್ಯುತ್, CCTV ಮತ್ತು ಗೃಹೋಪಯೋಗಿ ಸೇವೆಗಳು — ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ" data-en="Electrical, CCTV & Home Appliance Solutions — All in One Place">ವಿದ್ಯುತ್, CCTV ಮತ್ತು ಗೃಹೋಪಯೋಗಿ ಸೇವೆಗಳು — ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ</h1>
+      <p data-kn="ಮಾರಾಟ, ಅಳವಡಿಕೆ, ದುರಸ್ತಿ ಮತ್ತು ತಾಂತ್ರಿಕ ಸಹಾಯಕ್ಕಾಗಿ MK Enterprises ಅನ್ನು ಸಂಪರ್ಕಿಸಿ." data-en="Contact MK Enterprises for sales, installation, repairs and technical support.">ಮಾರಾಟ, ಅಳವಡಿಕೆ, ದುರಸ್ತಿ ಮತ್ತು ತಾಂತ್ರಿಕ ಸಹಾಯಕ್ಕಾಗಿ MK Enterprises ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/919019185144?text=Hello%20MK%20Enterprises%2C%20I%20need%20details." target="_blank" rel="noopener" data-kn="WhatsApp ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ" data-en="Contact on WhatsApp">WhatsApp ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ</a>
+        <a class="btn alt" href="#services" data-kn="ಸೇವೆಗಳು ನೋಡಿ" data-en="Explore Services">ಸೇವೆಗಳು ನೋಡಿ</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <strong>MK ENTERPRISES</strong>
+      <p data-kn="ಗುಣಮಟ್ಟದ ಉತ್ಪನ್ನಗಳು • ನಂಬಿಕಸ್ಥ ಸೇವೆ • ಸ್ಥಳೀಯ ಬೆಂಬಲ" data-en="Quality products • Reliable service • Local support">ಗುಣಮಟ್ಟದ ಉತ್ಪನ್ನಗಳು • ನಂಬಿಕಸ್ಥ ಸೇವೆ • ಸ್ಥಳೀಯ ಬೆಂಬಲ</p>
+      <p>📍 Thyagarthi, Karnataka</p>
+      <p>📞 90191 85144</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head"><h2 data-kn="ನಮ್ಮ ಸೇವೆಗಳು" data-en="Our Services">ನಮ್ಮ ಸೇವೆಗಳು</h2><p data-kn="ನಿಮ್ಮ ಮನೆ ಮತ್ತು ವ್ಯವಹಾರಕ್ಕೆ ಬೇಕಾದ ಪರಿಹಾರಗಳು." data-en="Solutions for your home and business.">ನಿಮ್ಮ ಮನೆ ಮತ್ತು ವ್ಯವಹಾರಕ್ಕೆ ಬೇಕಾದ ಪರಿಹಾರಗಳು.</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">⚡</div><h3 data-kn="ಎಲೆಕ್ಟ್ರಿಕಲ್ ಸಾಮಗ್ರಿಗಳು" data-en="Electrical Products">ಎಲೆಕ್ಟ್ರಿಕಲ್ ಸಾಮಗ್ರಿಗಳು</h3><p data-kn="ವಿದ್ಯುತ್ ಸಾಮಗ್ರಿಗಳ ಮಾರಾಟ ಮತ್ತು ಸಂಬಂಧಿತ ತಾಂತ್ರಿಕ ಸಹಾಯ." data-en="Electrical products and related technical support.">ವಿದ್ಯುತ್ ಸಾಮಗ್ರಿಗಳ ಮಾರಾಟ ಮತ್ತು ಸಂಬಂಧಿತ ತಾಂತ್ರಿಕ ಸಹಾಯ.</p></article>
+      <article class="card"><div class="icon">📹</div><h3>CCTV</h3><p data-kn="CCTV ಕ್ಯಾಮೆರಾ ಮಾರಾಟ, ಅಳವಡಿಕೆ ಮತ್ತು ನಿರ್ವಹಣೆ." data-en="CCTV camera sales, installation and maintenance.">CCTV ಕ್ಯಾಮೆರಾ ಮಾರಾಟ, ಅಳವಡಿಕೆ ಮತ್ತು ನಿರ್ವಹಣೆ.</p></article>
+      <article class="card"><div class="icon">☀️</div><h3 data-kn="ಸೋಲಾರ್ ಮತ್ತು UPS" data-en="Solar & UPS">ಸೋಲಾರ್ ಮತ್ತು UPS</h3><p data-kn="ಸೋಲಾರ್, ಇನ್ವರ್ಟರ್ ಮತ್ತು UPS ಪರಿಹಾರಗಳು." data-en="Solar, inverter and UPS solutions.">ಸೋಲಾರ್, ಇನ್ವರ್ಟರ್ ಮತ್ತು UPS ಪರಿಹಾರಗಳು.</p></article>
+      <article class="card"><div class="icon">🧺</div><h3 data-kn="ವಾಷಿಂಗ್ ಮೆಷಿನ್ ರಿಪೇರಿ" data-en="Washing Machine Repair">ವಾಷಿಂಗ್ ಮೆಷಿನ್ ರಿಪೇರಿ</h3><p data-kn="ವಾಷಿಂಗ್ ಮೆಷಿನ್ ಪರಿಶೀಲನೆ ಮತ್ತು ದುರಸ್ತಿ ಸೇವೆ." data-en="Inspection and repair service for washing machines.">ವಾಷಿಂಗ್ ಮೆಷಿನ್ ಪರಿಶೀಲನೆ ಮತ್ತು ದುರಸ್ತಿ ಸೇವೆ.</p></article>
+      <article class="card"><div class="icon">❄️</div><h3 data-kn="ಫ್ರಿಜ್ ರಿಪೇರಿ" data-en="Refrigerator Repair">ಫ್ರಿಜ್ ರಿಪೇರಿ</h3><p data-kn="ಫ್ರಿಜ್ ಸಮಸ್ಯೆಗಳ ಪರಿಶೀಲನೆ ಮತ್ತು ದುರಸ್ತಿ." data-en="Troubleshooting and repair for refrigerators.">ಫ್ರಿಜ್ ಸಮಸ್ಯೆಗಳ ಪರಿಶೀಲನೆ ಮತ್ತು ದುರಸ್ತಿ.</p></article>
+      <article class="card"><div class="icon">📺</div><h3 data-kn="TV ಮತ್ತು ಮೊಬೈಲ್ ಆಕ್ಸೆಸರೀಸ್" data-en="TV & Mobile Accessories">TV ಮತ್ತು ಮೊಬೈಲ್ ಆಕ್ಸೆಸರೀಸ್</h3><p data-kn="TVಗಳು ಮತ್ತು ಮೊಬೈಲ್ ಆಕ್ಸೆಸರೀಸ್ ಮಾರಾಟ." data-en="Sales of TVs and mobile accessories.">TVಗಳು ಮತ್ತು ಮೊಬೈಲ್ ಆಕ್ಸೆಸರೀಸ್ ಮಾರಾಟ.</p></article>
+      <article class="card"><div class="icon">💧</div><h3 data-kn="ವಾಟರ್ ಪ್ಯೂರಿಫೈಯರ್" data-en="Water Purifier">ವಾಟರ್ ಪ್ಯೂರಿಫೈಯರ್</h3><p data-kn="ವಾಟರ್ ಪ್ಯೂರಿಫೈಯರ್ ಮಾರಾಟ ಮತ್ತು ಸೇವೆ." data-en="Water purifier sales and service.">ವಾಟರ್ ಪ್ಯೂರಿಫೈಯರ್ ಮಾರಾಟ ಮತ್ತು ಸೇವೆ.</p></article>
+      <article class="card"><div class="icon">🔧</div><h3 data-kn="ದುರಸ್ತಿ ಮತ್ತು ಅಳವಡಿಕೆ" data-en="Repair & Installation">ದುರಸ್ತಿ ಮತ್ತು ಅಳವಡಿಕೆ</h3><p data-kn="ನಿಮ್ಮ ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ಸೇವೆ ಮತ್ತು ತಾಂತ್ರಿಕ ಮಾರ್ಗದರ್ಶನ." data-en="Service and technical guidance based on your needs.">ನಿಮ್ಮ ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ಸೇವೆ ಮತ್ತು ತಾಂತ್ರಿಕ ಮಾರ್ಗದರ್ಶನ.</p></article>
+      <article class="card"><div class="icon">🔌</div><h3 data-kn="ACDB / DCDB" data-en="ACDB / DCDB">ACDB / DCDB</h3><p data-kn="ಸೌರ ವಿದ್ಯುತ್ ವ್ಯವಸ್ಥೆಗಳಿಗೆ ACDB ಮತ್ತು DCDB ಪರಿಹಾರಗಳು." data-en="ACDB and DCDB solutions for solar power systems.">ಸೌರ ವಿದ್ಯುತ್ ವ್ಯವಸ್ಥೆಗಳಿಗೆ ACDB ಮತ್ತು DCDB ಪರಿಹಾರಗಳು.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div><div class="eyebrow" style="color:#0878d1">MK ENTERPRISES</div><h2 data-kn="ನಿಮ್ಮ ಸ್ಥಳೀಯ ತಾಂತ್ರಿಕ ಪಾಲುದಾರ" data-en="Your Local Technical Partner">ನಿಮ್ಮ ಸ್ಥಳೀಯ ತಾಂತ್ರಿಕ ಪಾಲುದಾರ</h2>
+      <p data-kn="ಥ್ಯಾಗರ್ತಿಯಲ್ಲಿ ಗ್ರಾಹಕರಿಗೆ ಉತ್ಪನ್ನಗಳು ಮತ್ತು ತಾಂತ್ರಿಕ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವುದು ನಮ್ಮ ಉದ್ದೇಶ. ನಿಮ್ಮ ಅಗತ್ಯವನ್ನು ತಿಳಿಸಿ — ಸೂಕ್ತ ಪರಿಹಾರ ಮತ್ತು ಅಂದಾಜು ಪಡೆಯಿರಿ." data-en="We aim to provide products and technical services to customers in Thyagarthi. Tell us what you need to get a suitable solution and estimate.">ಥ್ಯಾಗರ್ತಿಯಲ್ಲಿ ಗ್ರಾಹಕರಿಗೆ ಉತ್ಪನ್ನಗಳು ಮತ್ತು ತಾಂತ್ರಿಕ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವುದು ನಮ್ಮ ಉದ್ದೇಶ. ನಿಮ್ಮ ಅಗತ್ಯವನ್ನು ತಿಳಿಸಿ — ಸೂಕ್ತ ಪರಿಹಾರ ಮತ್ತು ಅಂದಾಜು ಪಡೆಯಿರಿ.</p>
+    </div>
+    <div class="about-panel"><h3 data-kn="ನಮ್ಮನ್ನು ಏಕೆ ಸಂಪರ್ಕಿಸಬೇಕು?" data-en="Why Contact Us?">ನಮ್ಮನ್ನು ಏಕೆ ಸಂಪರ್ಕಿಸಬೇಕು?</h3>
+      <ul class="ticks">
+        <li data-kn="ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಹಲವು ಸೇವೆಗಳು" data-en="Multiple services in one place">ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಹಲವು ಸೇವೆಗಳು</li>
+        <li data-kn="ಸ್ಥಳೀಯ ಸಂಪರ್ಕ ಮತ್ತು ಸಹಾಯ" data-en="Local contact and support">ಸ್ಥಳೀಯ ಸಂಪರ್ಕ ಮತ್ತು ಸಹಾಯ</li>
+        <li data-kn="ಕೆಲಸ ಆರಂಭಿಸುವ ಮೊದಲು ಅಂದಾಜು ಕೇಳಬಹುದು" data-en="Request an estimate before work begins">ಕೆಲಸ ಆರಂಭಿಸುವ ಮೊದಲು ಅಂದಾಜು ಕೇಳಬಹುದು</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head"><h2 data-kn="ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ" data-en="Get in Touch">ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ</h2><p data-kn="ಉತ್ಪನ್ನ ಅಥವಾ ಸೇವೆಯ ವಿವರಗಳಿಗಾಗಿ ಕರೆ ಮಾಡಿ ಅಥವಾ WhatsApp ಮಾಡಿ." data-en="Call or WhatsApp us for product and service enquiries.">ಉತ್ಪನ್ನ ಅಥವಾ ಸೇವೆಯ ವಿವರಗಳಿಗಾಗಿ ಕರೆ ಮಾಡಿ ಅಥವಾ WhatsApp ಮಾಡಿ.</p></div>
+    <div class="contact-grid">
+      <div class="contact-box"><h3>MK Enterprises</h3><p>📍 Thyagarthi, Karnataka – 577431</p><p>📞 <a href="tel:+919019185144">90191 85144</a></p><p>💬 <a href="https://wa.me/919019185144" target="_blank" rel="noopener">WhatsApp Chat</a></p></div>
+      <div class="contact-box"><h3 data-kn="ನಿಮ್ಮ ವಿಚಾರಣೆ ಕಳುಹಿಸಿ" data-en="Send Your Enquiry">ನಿಮ್ಮ ವಿಚಾರಣೆ ಕಳುಹಿಸಿ</h3><p data-kn="WhatsApp ಬಟನ್ ಒತ್ತಿ. ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಬೇಕಾದ ಸೇವೆಯನ್ನು ಸಂದೇಶದಲ್ಲಿ ಬರೆಯಿರಿ." data-en="Tap the WhatsApp button and include your name and the service you need.">WhatsApp ಬಟನ್ ಒತ್ತಿ. ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಬೇಕಾದ ಸೇವೆಯನ್ನು ಸಂದೇಶದಲ್ಲಿ ಬರೆಯಿರಿ.</p><a class="btn" style="color:#073b78" href="https://wa.me/919019185144?text=Hello%20MK%20Enterprises" target="_blank" rel="noopener" data-kn="ವಿಚಾರಣೆ ಕಳುಹಿಸಿ" data-en="Send Enquiry">ವಿಚಾರಣೆ ಕಳುಹಿಸಿ</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© <span id="year"></span> MK Enterprises, Thyagarthi. <span data-kn="ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ." data-en="All rights reserved.">ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</span></footer>
+<a class="float" href="https://wa.me/919019185144" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+  let language = "kn";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("langBtn").addEventListener("click", () => {
+    language = language === "kn" ? "en" : "kn";
+    document.documentElement.lang = language;
+    document.querySelectorAll("[data-kn][data-en]").forEach(el => {
+      el.textContent = el.dataset[language];
+    });
+    document.getElementById("langBtn").textContent = language === "kn" ? "English" : "ಕನ್ನಡ";
+  });
+</script>
+</body>
+</html>
